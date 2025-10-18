@@ -1,0 +1,10 @@
+fastapi==0.119.0
+uvicorn[standard]==0.38.0
+python-multipart==0.0.20
+pydantic==2.12.3
+numpy==2.3.4
+# Chatterbox dependencies with fixed versions to ensure compatibility
+chatterbox-tts==0.1.4
+torch==2.6.0
+torchaudio==2.6.0
+
